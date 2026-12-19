@@ -1,0 +1,12 @@
+# IntelliJ IDEA
+.idea/
+
+# Compiled Java files
+out/
+*.class
+
+# Personal notes storage
+notes.dat
+
+# Exported notes
+export/
